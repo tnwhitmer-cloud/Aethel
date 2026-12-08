@@ -1,0 +1,21 @@
+---
+name: "Hops (Connor)"
+role: protagonist
+age: "3"
+faction: "Fake Wizard "
+type: character
+---
+# Hops 
+Conner
+## Physical Description
+Pyromancer Rabbit, Not Buff, 3 yrs old
+
+
+## Personality
+Gullible(was born Yesterday)
+
+## Goals
+"survive" and Eat carrots, rout out animal testers, and destroy them.
+
+## Secrets
+_None provided._

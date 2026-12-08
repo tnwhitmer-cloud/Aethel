@@ -1,0 +1,20 @@
+formulas:
+  Untitled: ""
+views:
+  - type: table
+    name: Locations Within
+    filters:
+      and:
+        - "!parent.isEmpty()"
+    groupBy:
+      property: parent
+      direction: ASC
+    order:
+      - file.name
+      - entry_type
+      - type
+    sort:
+      - property: entry_type
+        direction: DESC
+      - property: type
+        direction: ASC
