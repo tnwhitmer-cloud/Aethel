@@ -1,3 +1,4 @@
+extends: default
 configuration:
   pageTitle: Aethel
   baseUrl: tnwhitmer-cloud.github.io/Aethel
