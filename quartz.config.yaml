@@ -2,3 +2,7 @@ extends: default
 configuration:
   pageTitle: Aethel
   baseUrl: tnwhitmer-cloud.github.io/Aethel
+  publishAssets: referenced
+plugins:
+  - source: "@quartz-community/explicit-publish"
+    enabled: true

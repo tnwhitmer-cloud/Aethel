@@ -1,0 +1,10 @@
+{
+  "world-builder:open-sidebar": [
+    {
+      "modifiers": [
+        "Alt"
+      ],
+      "key": "W"
+    }
+  ]
+}
