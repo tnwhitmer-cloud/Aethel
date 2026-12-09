@@ -1,3 +1,6 @@
+---
+publish: "true"
+---
 ### The Great Fissure and the Raising of the Guardian Towers
 
 **Date/Era:** 0

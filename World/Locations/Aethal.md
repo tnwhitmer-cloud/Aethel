@@ -4,6 +4,7 @@ type: other
 parent: ""
 entry_type: location
 tags:
+publish: "true"
 ---
 # Aethal
 

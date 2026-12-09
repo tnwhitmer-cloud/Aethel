@@ -13,6 +13,7 @@ views:
       - file.name
       - entry_type
       - type
+      - publish
     sort:
       - property: entry_type
         direction: DESC

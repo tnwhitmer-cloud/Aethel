@@ -1,3 +1,6 @@
+---
+publish: "true"
+---
 ![[Kingdom of Eldria.png]]
 ### The Realm After the Era of Strife
 
@@ -5,7 +8,7 @@ Long ago, the [[Cataclysm - The Cataclysm of the Shattered Sky| Catalysm of Shat
 
 After the [[The Fall of the Great Demon King]], starting the [[Era of Strife - Cleansing of the South and the Northern Surge| Era of Strife]], demonic hordes surged across the northern wastes from planar rifts like the Demon’s Maw.  While the **Wilde North** was overwhelmed and forced behind fortified walls, the **Civilized South** weathered the storm. Protected by the Great Fissure, old-god wardings, and disciplined armies, the southern realm systematically purged breaching fiends and forged a lasting peace. Today, the south flourishes under the [[Kingdom of Eldria]]—though the northern horizon remains treacherous, and tension lingers at the border.
 
-# Glenshire
+# [[Glenshire]]
 
 **Part of:** [[Kingdom of Eldria]]
 ## Description

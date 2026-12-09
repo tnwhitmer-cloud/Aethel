@@ -4,6 +4,7 @@ type: city
 parent: The Wilde North
 entry_type: location
 category:
+publish: "true"
 ---
 
 # Comeral

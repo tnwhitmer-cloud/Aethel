@@ -1,8 +1,9 @@
 ---
-name: "The Great Windmill"
+name: The Great Windmill
 type: landmark
-parent: "Glenshire"
+parent: Glenshire
 entry_type: location
+publish: "true"
 ---
 
 # The Great Windmill

@@ -1,8 +1,9 @@
 ---
-name: "The Millstone & Mug"
+name: The Millstone & Mug
 type: building
-parent: "Glenshire"
+parent: Glenshire
 entry_type: location
+publish: "true"
 ---
 
 # The Millstone & Mug

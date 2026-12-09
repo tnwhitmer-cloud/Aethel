@@ -1,3 +1,6 @@
+---
+publish: "true"
+---
 ### The Fall of the Great Demon King
 
 **Date/Era:** 82 

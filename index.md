@@ -4,7 +4,9 @@ publish: "true"
 ---
 
 
-Here you can explore my notes on:
-- [[Glenshire]]
+Player Info
+[[Aethel]]
+[[Welcome to Glenshire]]
 
-
+ Session Notes
+ [[2026-12-02]] Session 0

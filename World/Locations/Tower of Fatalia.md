@@ -1,8 +1,9 @@
 ---
-name: "Tower of Fatalia"
+name: Tower of Fatalia
 type: landmark
-parent: "The Guardian Towers"
+parent: The Guardian Towers
 entry_type: location
+publish: "true"
 ---
 
 # Tower of [[Fatalia]]

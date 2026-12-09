@@ -5,6 +5,7 @@ parent: Kingdom of Eldria
 entry_type: location
 tags:
 category:
+publish: "true"
 ---
 
 # Glenshire

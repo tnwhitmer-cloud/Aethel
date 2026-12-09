@@ -3,6 +3,7 @@ title: "The Era of Strife: Cleansing of the South and the Northern Surge"
 date: 82-107 - Era of Strife
 entry_type: timeline
 Era: Era of Strife
+publish: "true"
 ---
 
 # The Era of Strife: Cleansing of the South and the Northern Surge

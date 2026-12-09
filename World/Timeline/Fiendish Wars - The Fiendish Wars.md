@@ -1,7 +1,8 @@
 ---
-title: "The Fiendish Wars"
-date: "0-82 - Fiendish Wars"
+title: The Fiendish Wars
+date: 0-82 - Fiendish Wars
 entry_type: timeline
+publish: "true"
 ---
 
 # The Fiendish Wars

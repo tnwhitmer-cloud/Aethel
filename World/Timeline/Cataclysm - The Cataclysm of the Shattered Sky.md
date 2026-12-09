@@ -1,7 +1,8 @@
 ---
-title: "The Cataclysm of the Shattered Sky"
-date: "0 / Cataclysm"
+title: The Cataclysm of the Shattered Sky
+date: 0 / Cataclysm
 entry_type: timeline
+publish: "true"
 ---
 
 # The Cataclysm of the Shattered Sky

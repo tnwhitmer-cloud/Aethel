@@ -3,6 +3,7 @@ name: "The Guardian Towers "
 type: Settlement
 parent: Kingdom of Eldria
 entry_type: location
+publish: "true"
 ---
 
 # The Guardian Towers 

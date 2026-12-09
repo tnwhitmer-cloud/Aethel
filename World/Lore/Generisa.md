@@ -5,6 +5,7 @@ entry_type: lore
 alignment: Chaotic Evil
 Domain: Life, Nature War
 type: Old Gods
+publish: "true"
 ---
 # [[FoolsGold_v1.2.0.pdf#page=58&offset=0,780,0|Generisa]]
 ![[Generisa_Description.png]]

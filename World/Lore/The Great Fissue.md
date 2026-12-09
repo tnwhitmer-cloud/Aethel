@@ -2,6 +2,7 @@
 title: The Great Fissue
 category: history
 entry_type: lore
+publish: "true"
 ---
 
 # The Great Fissue

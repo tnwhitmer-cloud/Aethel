@@ -1,7 +1,8 @@
 ---
-title: "The First Currents and Forgotten Foundations"
-date: "Pre-Cataclysm Era"
+title: The First Currents and Forgotten Foundations
+date: Pre-Cataclysm Era
 entry_type: timeline
+publish: "true"
 ---
 
 # The First Currents and Forgotten Foundations

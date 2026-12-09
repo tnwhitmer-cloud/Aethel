@@ -1,3 +1,6 @@
+---
+publish: "true"
+---
 _he World of Aethel: A Land Divided_
 
 ## General

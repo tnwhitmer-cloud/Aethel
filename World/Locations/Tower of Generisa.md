@@ -1,8 +1,9 @@
 ---
-name: "Tower of Generisa"
+name: Tower of Generisa
 type: landmark
-parent: "The Guardian Towers"
+parent: The Guardian Towers
 entry_type: location
+publish: "true"
 ---
 
 # Tower of [[Generisa]]
