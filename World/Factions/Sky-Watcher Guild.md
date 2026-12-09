@@ -5,6 +5,7 @@ goals: "Preserving the Giant: Their primary mandate is structural integrity. Wit
 entry_type: faction
 parent: Glenshire
 type: guild
+publish: "true"
 ---
 
 # Sky-Watcher Guild

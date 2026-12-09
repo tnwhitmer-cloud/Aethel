@@ -4,6 +4,7 @@ role: protagonist
 age: "47"
 faction: Chaplin
 type: character
+publish: "true"
 ---
 
 # Brother Gandris 

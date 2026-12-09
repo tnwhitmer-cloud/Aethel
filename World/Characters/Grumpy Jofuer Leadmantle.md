@@ -4,6 +4,7 @@ role: protagonist
 age: "145"
 faction: Ex soldier
 type: character
+publish: "true"
 ---
 
 # Grumpy Jofuer Leadmantle 

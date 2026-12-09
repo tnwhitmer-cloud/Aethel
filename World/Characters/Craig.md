@@ -4,6 +4,7 @@ role: protagonist
 age: "33"
 faction: City Guard
 type: character
+publish: "true"
 ---
 # Craig 
 Eric

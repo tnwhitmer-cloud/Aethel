@@ -5,6 +5,7 @@ goals:
 entry_type: faction
 parent: The Civilized South
 type: Country
+publish: "true"
 ---
 
 # Kingdom of Eldria

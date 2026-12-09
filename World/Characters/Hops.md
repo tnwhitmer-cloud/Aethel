@@ -1,9 +1,10 @@
 ---
-name: "Hops (Connor)"
+name: Hops (Connor)
 role: protagonist
 age: "3"
 faction: "Fake Wizard "
 type: character
+publish: "true"
 ---
 # Hops 
 Conner
