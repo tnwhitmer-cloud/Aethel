@@ -1,5 +1,5 @@
 ---
-name: Brother Gangrous (Scott)
+name: Brother Gandris (Scott)
 role: protagonist
 age: "47"
 faction: Chaplin
@@ -9,6 +9,8 @@ publish: "true"
 
 # Brother Gandris 
 Scott
+
+![[Pasted image 20261209202508.png|305]]
 ## Physical Description
 Human Cleric (Combat Chaplin), Human, Buff
 

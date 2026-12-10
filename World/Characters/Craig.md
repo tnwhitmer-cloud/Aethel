@@ -8,7 +8,7 @@ publish: "true"
 ---
 # Craig 
 Eric
-https://klipy.com/gifs/craig-tucker-craig
+![[Pasted image 20261209202545.png|227]]
 
 ## Physical Description
 Human fighter, not buff, 

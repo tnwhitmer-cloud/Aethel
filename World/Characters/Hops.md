@@ -8,6 +8,8 @@ publish: "true"
 ---
 # Hops 
 Conner
+
+![[Pasted image 20261209202443.png]]
 ## Physical Description
 Pyromancer Rabbit, Not Buff, 3 yrs old
 
