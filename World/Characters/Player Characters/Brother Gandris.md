@@ -10,6 +10,7 @@ publish: "true"
 # Brother Gandris 
 Scott
 
+Gan-Dris  
 ![[Pasted image 20261209202508.png|305]]
 ## Physical Description
 Human Cleric (Combat Chaplin), Human, Buff
