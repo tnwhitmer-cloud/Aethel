@@ -1,5 +1,5 @@
 ---
-title: Welcome to My Digital Garden
+title: Aethel TTRPG (PF2e)
 publish: "true"
 ---
 
