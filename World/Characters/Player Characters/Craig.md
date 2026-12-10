@@ -8,7 +8,7 @@ publish: "true"
 ---
 # Craig 
 Eric
-![[Pasted image 20261209202545.png|227]]
+![[Pasted image 20261209212126.png|469]]
 
 ## Physical Description
 Human fighter, not buff, 
