@@ -9,7 +9,7 @@ publish: "true"
 
 # Grumpy Jofuer Leadmantle 
 Jules
-![[Pasted image 20261209202612.png]]
+![[Pasted image 20261209210619.png]]
 ## Physical Description
 Ex-Soldier Dwarf Barbarian, Buff
 ## Personality
