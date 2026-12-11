@@ -5,7 +5,7 @@ entry_type: lore
 Domain: Death, Knowledge, War
 alignment: Lawful Neutral
 type: Anahael
-publish: "True"
+publish: "true"
 ---
 
 # Xoras

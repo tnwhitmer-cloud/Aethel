@@ -1,9 +1,10 @@
 ---
-name: "San Dirklas"
+name: San Dirklas
 role: protagonist
 age: "47"
-faction: "Merchent"
+faction: Merchent
 type: character
+publish: "true"
 ---
 
 # San Dirklas
