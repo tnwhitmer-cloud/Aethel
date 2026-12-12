@@ -1,4 +1,13 @@
 {
-	"nodes":[],
-	"edges":[]
+	"nodes":[
+		{"id":"2b52a748e35ec2c2","type":"text","text":"Giant Rats Cellar","x":-454,"y":-177,"width":154,"height":60},
+		{"id":"52e6b75a2fbe043e","type":"text","text":"Upon Recieving Reward, patrons start to arrive: rumors of the north","x":-216,"y":-353,"width":250,"height":93},
+		{"id":"49890b74a2c27768","type":"text","text":"Find warm, humming, palm-sized pale-blue crystal shard ","x":-216,"y":-40,"width":376,"height":97},
+		{"id":"2224d192b6193479","type":"text","text":"Find hidden workshop (ties to San Dirklas's grandfather + patched walls)","x":-216,"y":-177,"width":250,"height":97}
+	],
+	"edges":[
+		{"id":"4f1c8a107396a94d","fromNode":"2b52a748e35ec2c2","fromSide":"right","toNode":"49890b74a2c27768","toSide":"left"},
+		{"id":"f66b21da102bb12b","fromNode":"2b52a748e35ec2c2","fromSide":"right","toNode":"52e6b75a2fbe043e","toSide":"left"},
+		{"id":"8f5cea5c89092c7f","fromNode":"2b52a748e35ec2c2","fromSide":"right","toNode":"2224d192b6193479","toSide":"left"}
+	]
 }
