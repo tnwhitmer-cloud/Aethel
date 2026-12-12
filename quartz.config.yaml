@@ -6,3 +6,5 @@ configuration:
 plugins:
   - source: "@quartz-community/explicit-publish"
     enabled: true
+    options:
+      folderClickBehavior: collapse
