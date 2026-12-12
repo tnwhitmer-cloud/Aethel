@@ -4,6 +4,8 @@ publish: "false"
 # Plot Alpha
 
 ## Act 1 - A slight Drag in the Wind
+
+### Beat 1: Exposition 
 - Slight slow down noticed
 	- Decreased goods intake from [[Comeral]]
 	- Personal observations
@@ -22,7 +24,7 @@ publish: "false"
 	- Documents, Relics, and Research
 	- Secretive Activity & Strange Tells *( Who Is Hiding & Why, and How this place feels wrong)*
 
-**Climax**:
+- ### Beat 12: Inciting Incident
 ## Act 2 - The Siphoned Current
 	
 * They spot signs that natural/ley-line energy is being tapped or corrupted rather than naturally fading.
