@@ -6,23 +6,17 @@ publish: "false"
 ## Act 1 - A slight Drag in the Wind
 
 ### Beat 1: Exposition 
-- Slight slow down noticed
-	- Decreased goods intake from [[Comeral]]
-	- Personal observations
-		- Sky watchers Guild Highly Defense?
-	- Town Power Fluctuation
-- Pale Blue Crystal: 
-	- Arcane 
-		- What is does:
-	- Relgious 
-		- Stella's Spark: The dead Anahael once Tied to the Sun
-		- Fluctuation:  Tied to Nothing
-	- Occultism 
-		- Pre-Cataclysm (The Shell and Hum): Veiled ley-lines, shifting monoliths, and forgotten foundations predating the Shattered Sky and recorded borders
-- Wrong from Inside
-	- Zombies / Lack of Human Personnel - *What’s Missing & What’s Lurking*
-	- Documents, Relics, and Research
-	- Secretive Activity & Strange Tells *( Who Is Hiding & Why, and How this place feels wrong)*
+## 1. The Surface Symptoms (The Slowdown)
+
+- 
+    
+- **Personal Observations — The Sky Watchers Guild:** They’ve shifted from academics to paranoid sentinels.
+    
+    - _Behavioral shifts:_ Telescopes are no longer pointed solely at the heavens—several brass spyglasses are angled down toward the town’s own rooftops and the road to [[Comeral]].
+        
+    - _Physical security:_ Iron shutters on the observatory windows stay drawn during the day. Initiates travel in pairs, avoid eye contact, and wear heavy coats even when the weather doesn't warrant it. If approached, they deflect with stiff, rehearsed excuses about "atmospheric interference" or "calibration schedules."
+        
+- **Town Power Fluctuation:** Magical or mechanical utilities don't fail completely; they _hesitate_. Streetlamps dim in unison for three heartbeats before flaring too bright. Water pumps sputter and reverse for a split second. Clockwork devices lose a few minutes every night—never at the same time, and always in a wave radiating outward from a single district.
 
 - ### Beat 12: Inciting Incident
 ## Act 2 - The Siphoned Current
